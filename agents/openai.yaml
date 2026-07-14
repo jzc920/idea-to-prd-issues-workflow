@@ -1,0 +1,6 @@
+interface:
+  display_name: "Idea to PRD Issues Workflow"
+  short_description: "Turn ideas into PRDs and full issue backlogs"
+  default_prompt: "Use $idea-to-prd-issues-workflow to turn this idea into a PRD, vertical issue backlog, dependency graph, and full loop-execution handoff packet."
+policy:
+  allow_implicit_invocation: false
